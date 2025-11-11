@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busca UFAPE Excelência Veterinária</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header-busca">
+        <h1>O que você precisa?</h1>
+        
+        <div class="search-container">
+            <input type="text" id="buscaRapida" placeholder="Pesquise aqui: Ramal, Especialista, Termos, Protocolos...">
+            <button onclick="realizarBusca()">🔍</button>
+        </div>
+    </div>
+
+    <main class="menu-principal">
+        <div class="card-grid">
+            <a href="resultados.html?tipo=especialistas" class="card especialistas">
+                <span class="icon">🧑‍⚕️</span>
+                <span class="title">Busca de Especialistas/Clínicas</span>
+            </a>
+
+            <a href="resultados.html?tipo=protocolos" class="card protocolos">
+                <span class="icon">📋</span>
+                <span class="title">Protocolos de Atendimento</span>
+            </a>
+
+            <a href="resultados.html?tipo=ramais" class="card ramais">
+                <span class="icon">📞</span>
+                <span class="title">Ramais e Contatos Internos</span>
+            </a>
+
+            <a href="resultados.html?tipo=termos" class="card termos">
+                <span class="icon">📚</span>
+                <span class="title">Termos e Nomenclaturas</span>
+            </a>
+
+            <a href="resultados.html?tipo=cobranca" class="card cobranca">
+                <span class="icon">💲</span>
+                <span class="title">Regras de Cobrança</span>
+            </a>
+
+            <a href="resultados.html?tipo=faq" class="card duvidas">
+                <span class="icon">❓</span>
+                <span class="title">Dúvidas Gerais (FAQ)</span>
+            </a>
+        </div>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
